@@ -10,4 +10,5 @@ int main(int argc, char **argv) {
   ros::NodeHandle nodeHandle;
   AGVRobotInfo robotInfo = AGVRobotInfo(&nodeHandle);
   robotInfo.publish_data();
+  ros::spin();
 }
